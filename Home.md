@@ -1,1 +1,3 @@
-Welcome to the mvp_platform wiki!
+# Blogs
+
+[Fall Term](https://github.com/CS461-MVP/mvp_platform/wiki/Fall-Term)
