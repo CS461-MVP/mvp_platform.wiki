@@ -12,3 +12,6 @@ For next week I am not sure what to expect, hopefully we are able to involve our
 
 ## Josh
 
+This week we mostly worked on figuring out a time that was going to work for all of us. I think we finally have a solidified time. We also figured out quite a lot of ideas about the tools we could use to design the online application. 
+
+Next week, we need to revise our problem statement as well as start working on our Client Requirements Document. Overall, we weren't able to accomplish much this week, but that had a lot to do with the fact that our client hasn't really been responding to us. We now have a real wiki which is awesome.
