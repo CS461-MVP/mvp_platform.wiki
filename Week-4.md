@@ -8,7 +8,9 @@ For next week I am not sure what to expect, hopefully we are able to involve our
 
 ## Evan
 
+Client communication was a big theme for us this week, with his feedback necessary for us to move forward on our problem statement and helpful for our requirements docs. We were able to meet with our TA and work out a timeslot for that, which is awesome.
 
+For this coming week, the revised problem statement and client req documents are the most important things in the pipeline. Hopefully we'll be able to get client feedback and get those docs done! 
 
 ## Josh
 
