@@ -1,5 +1,9 @@
 ## Steven
 
+This week we were tasked with revising and turning in our problem statement. This was worked on by Josh and I and turned in by Evan. We also began work on the requirements document which has been intimidating! There has been so much stuff to cover.
+
+Next week we have to complete a final draft of our requirements document and then have our client review it and sign it. 
+
 ## Evan
 
 ## Josh
