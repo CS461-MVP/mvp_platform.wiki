@@ -19,3 +19,8 @@ I need to speak with my team about contacting our client for another meeting to 
 
 ## Josh
 
+This week was difficult because I had rather large assignments being due at midnight, on nights where we needed to revise our Requirements Document and get it emailed to our client. We managed to finish the revising of the Requirements Document and get it signed just a couple of hours before it was due.
+
+Our Client hasn't been very responsive to our emails, and we're running into quite a bit of trouble just trying to communicate with him in general. We've had quite a few questions about the platform, but haven't been able to get the proper feedback we need from our client. Hopefully this will change as we continue into the nitty-gritty parts of the project.
+
+This next week shouldn't be too much of a problem, as we've gotten most of the big documents out of the way. Unfortunately, we still haven't figured out a time for all of us to meet weekly. I want to bring this up next class meeting, because us meeting once a week for a fixed amount of time is important. My teammates really pulled through this week because I was so busy with other schoolwork, so shout out to them.
