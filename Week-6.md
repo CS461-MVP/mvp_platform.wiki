@@ -9,13 +9,18 @@ I emailed our client a draft on Monday, and received no response by Wednesday.
 
 I emailed our client a draft on Wednesday, and as of this time have not received a response nor has our client opened the Requirements document via DocuSign. This is greatly concerning, but also understandable because he is traveling right now.
 
-
 Next Week:
 I am hoping that we can get an extension for the signature of our requirements document, as at this time I do not feel that we will have a signature from our client.
 
 I need to speak with my team about contacting our client for another meeting to try and get communication ironed out to prevent these large gaps in communication.
+
 ## Evan
 
+This week, we did finished requirements document. After meeting with our TA, we polished it and removed sections where specific wording could lead to unnecessary constraints, and we sent it off to our client with the required 48 hours notice. He luckily did get it back, just barely in time for turn-in. 
+
+In terms of problems, the only main problem I currently see is client communication. It could be going a little smoother in terms of feedback time, as currently it's mostly send -> wait 48 hours -> get a signature just in time. 
+
+This coming week, I'm heading to the bay area via a camping roadtrip, so I'll not be online as much as would be good. My hope is that I can get enough done early in the week to compensate for the trip; luckily, I'll be back online and able to work by Friday evening giving my plenty of time before the Monday deadline.
 
 ## Josh
 
