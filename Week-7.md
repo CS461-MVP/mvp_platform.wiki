@@ -11,6 +11,9 @@ Adding bibliography entries for the requirements document proved way more diffic
 
 ## Evan
 
+This week is working-on-Tech-Review time! Unfortunately I also have a rendez-vous in California for which I won't be online. The plan for me is to get things done during the weekend days I'll be available.
+
+In terms of problems, that's the main one for me -- not being available. My hope is that we'll have a decent core done, and I'll be able to fill out my sections offline on the plane ride home.
 
 ## Josh
 
