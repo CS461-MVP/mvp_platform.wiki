@@ -11,5 +11,7 @@ Keeping in touch with our client has been difficult. With our client traveling o
 
 ## Evan
 
+This week, I worked with the rest of the group to finish the tech review. Afterwards, Steven made some changes to make it a little better, so shoutout to him! Next week is thanksgiving, so I might try to get some things done on the design doc while up with family in Portland. Our client hasn't been the most available, so we're pushing forward with the information available to us.
+
 ## Josh
 
