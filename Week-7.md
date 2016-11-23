@@ -17,3 +17,8 @@ In terms of problems, that's the main one for me -- not being available. My hope
 
 ## Josh
 
+While this week was stressful and difficult to get everything done in an orderly fashion, we managed to complete or start most items. We received some very helpful feedback from our TA (Jon Dodge) on our Requirements Document.
+
+The next week we'll start focusing down on our Technology Review. While this seems like a difficult task, I think we have enough technologies to get pretty far with this. There is still quite a bit of confusion as to some of the requirements our client wants, as we haven't really had a chance to group talk.
+
+No Major problems this week, I do need to learn how to use LaTeX though. Hopefully this won't take too long and won't cause our group too much trouble.
