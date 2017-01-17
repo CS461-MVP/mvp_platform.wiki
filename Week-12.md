@@ -1,7 +1,7 @@
 # Second Week Winter Term
 
 ## Steven
-This week wee began our weekly meetings, though our client had to cancel meeting for the first two weeks.
+This week we began our weekly meetings, though our client had to cancel meeting for the first two weeks.
 
 We also setup our meetings with Jon, which was actually pretty difficult to find a time that worked for all four of our schedules.
 
