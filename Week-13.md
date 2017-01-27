@@ -9,5 +9,8 @@ We also worked on getting the framework up and running (TS Lint has been giving 
 
 # Evan
 
+This week Carlos cancelled due to calendar migration issues, so we've rescheduled for next week at 9am. Hopefully that'll work out...
+
+I'm working on getting that backend still moving forward. 
 
 #Josh
