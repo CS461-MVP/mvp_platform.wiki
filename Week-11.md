@@ -12,3 +12,6 @@ This week, we're not really working on too much. We'll be meeting with Carlos in
 In the mean time, I worked on some of the book management backend over break. I'll continue working on that in my free time.
 
 ## Josh
+The very end of the break, we were able to get a meeting with Carlos to clear up some possible fallout from the previous term. While we were able to get confirmation on some of the technologies we are using, we didn't sort out a few in the backend. We were able to, however, figure when we could meet with him the following weeks after he moved into his new office. This means we won't be meeting with him for at least two weeks.
+
+As far as figuring out user stories and possible work we could be doing, we managed to develop a game plan of how we can divide and conquer most of it.
