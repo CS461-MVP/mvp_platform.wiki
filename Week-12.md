@@ -9,6 +9,7 @@ We plan to continue working on the User Stories and Framework so we are able to 
 
 ## Evan
 
+This week we set up meetings with Jon and I've fleshed out the required API for the backend. Barring issues, I'm going to be implementing that for the next few weeks.
 
 ## Josh
 Our group managed to meet this week and accomplish setting up the basic architecture of the application. Me and Steven are moving forward with Aurelia and are doing are best to get it configured. 
