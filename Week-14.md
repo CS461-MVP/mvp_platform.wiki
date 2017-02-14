@@ -11,3 +11,8 @@ This week we got to meet with Dr Jensen about the state of the backend system (w
 My plan for the next few days is to work on more backend integration, including getting the textbook to render properly.
 
 #Josh
+We finally got the ball rolling this week because we were able to meet with Dr. Jensen. This led to discussion about work flow designs with a low fidelity goal. 
+
+Me and Steven got a fully working version of Aurelia working on a local server, and now we're working on the the basic layout. 
+
+Evan has still been making good progress on the backend, and was able to show Dr. Jensen the basic foundation of the backend. 
