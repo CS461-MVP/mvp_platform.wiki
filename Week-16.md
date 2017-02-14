@@ -7,6 +7,8 @@ I plan to continue working on our document revisions, as well as our Progress Re
 Something that will be better next week is availability, as this week has a lot of midterms for various classes.
 
 # Evan
+After our meeting with Carlos, we were able to refine our vision for the interface. He mainly stressed making it simpler, and making it less duplicative. We now have an idea around how the user will go about editing a scrap, editing a chapter, etc., and when to render PDFs.
 
+This week is mainly going to be capstone assignments -- the revised documents and the video summary.
 
 #Josh
