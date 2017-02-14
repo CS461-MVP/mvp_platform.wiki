@@ -8,6 +8,8 @@ Next week I plan to show Dr. Jensen our designs and take in any feedback he migh
 
 
 # Evan
+We didn't meet with Carlos this week, as we've made those every-other. Instead, we used the time to polish existing features we'd already worked on, and write new frontend and backend features. Personally, I got textbook rendering working, which was annoyingly difficult, but it's finally done!
 
+At our next meeting, we're primarily going to show Carlos our frontend prototype designs to get feedback on user flow, interface direction, and the like.
 
 #Josh
