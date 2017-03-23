@@ -1,5 +1,9 @@
 # Steven
+For the tenth week of the term, I worked with Evan and Josh to get the Aurelia project running on my Hackintosh machine so we can continue to develop now that we are using the one page application, which requires the Aurelia project to be running. Before this I was able to make changes and simply refresh the page. This has been a minor inconvenience, but the router is worth it.
 
+For our meeting with Carlos last week, we decided to skip a meeting next week, as we all would be busy with Finals, himself included. We plan to start again first week of Spring term. 
+
+Next week I don't envision having a lot of time to dedicate to the project beyond documentation for the progress report and the video. I plan to work through Spring break however so we can continue to make progress.
 
 # Evan
 
