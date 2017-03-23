@@ -1,5 +1,7 @@
 # Steven
+This week consisted of Josh and I spending time together and working through getting the Aurelia router integrated. We were able to do so, but we had a few issues with getting the application to work on another machine besides Josh's computer. We plan to work through this during our team meeting, as having the application only work on one computer is not ideal. Josh and I also worked on Aurelia tabs, for tabbed browsing on our one page application, but ran into some issues getting  everything working.
 
+We plan to continue working on this next week and hope to have it working by finals week. We have a meeting with our client next week and will talk about the Aurelia router and Aurelia tabs.
 
 # Evan
 
