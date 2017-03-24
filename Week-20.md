@@ -6,6 +6,6 @@ For our meeting with Carlos last week, we decided to skip a meeting next week, a
 Next week I don't envision having a lot of time to dedicate to the project beyond documentation for the progress report and the video. I plan to work through Spring break however so we can continue to make progress.
 
 # Evan
-
+Finally the term is coming to a close! We've decided to put off our next meeting to the first week of spring break. At this point we're overloaded with other projects and don't anticipate having time to work on the technical part of the project, but we will be able to get together to build the final presentation done soon.
 
 # Josh
