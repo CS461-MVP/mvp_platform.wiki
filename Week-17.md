@@ -5,6 +5,7 @@ I do feel we are a little behind, but next week we are planning on going through
 
 # Evan
 
+After not meeting with Dr Jensen this week, we were able to hammer out user stories for the future. We have a lot to work on but honestly at this point I feel comfortable we will be able to get all of this done on time.
 
 # Josh
 No meeting with Dr. Jensen this week, but we were able to hammer out all our user stories and figure out what we need for both the front end and the backend. As far as the front end goes, I feel like me and Steven still have quite a lot to accomplish, but hopefully we'll jump on that soon.
