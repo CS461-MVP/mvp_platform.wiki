@@ -13,7 +13,7 @@ This week Carlos cancelled due to calendar migration issues, so we've reschedule
 
 I'm working on getting that backend still moving forward. 
 
-#Josh
+# Josh
 The major changes this week had to do with our client switching his availability to once every two weeks, this hasn't been too much of a problem yet. 
 
 The backend has been progressing with Evan, and me and Steven got a semi working version of the Javascript framework working for Aurelia. Me and Even were able to meet this week briefly to discuss progress.
