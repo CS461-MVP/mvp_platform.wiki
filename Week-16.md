@@ -11,7 +11,7 @@ After our meeting with Carlos, we were able to refine our vision for the interfa
 
 This week is mainly going to be capstone assignments -- the revised documents and the video summary.
 
-#Josh
+# Josh
 Our meeting with Dr. Jensen went very well, he gave us constructive feedback on our designs and we were able to demo the front of the application to him. Me and Steven are going to continue working on the pdfviewer and integrating it into the application. 
 
 We also need to work on a progress report, which will be in the form of a video with edits from last time. We're going to demo our front end as well as our back end for this. It's due on Friday, and with Valentine's Day in the middle, it might be difficult to accomplish everything without the use of an all nighter.
