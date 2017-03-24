@@ -12,7 +12,7 @@ We didn't meet with Carlos this week, as we've made those every-other. Instead, 
 
 At our next meeting, we're primarily going to show Carlos our frontend prototype designs to get feedback on user flow, interface direction, and the like.
 
-#Josh
+# Josh
 Me and Steven started working on a PDF viewer by following a guide online. This led to some good progress as far as knowledge for the two of us. We have our meeting with Dr. Jensen this week, and we want to have this done before showing him. 
 
 Steven worked on prototypes and I branched off into finishing the pdfviewer demo. 
