@@ -9,3 +9,4 @@ Next week I don't envision having a lot of time to dedicate to the project beyon
 Finally the term is coming to a close! We've decided to put off our next meeting to the first week of spring break. At this point we're overloaded with other projects and don't anticipate having time to work on the technical part of the project, but we will be able to get together to build the final presentation done soon.
 
 # Josh
+This is the last week of the term, and unfortunately we weren't really able to accomplish more from last week because of finals coming to a close. We also decided not to meet with Carlos this week in order to give us more time to bring something deliverable to the next meeting. Spring break is finally here! (sorta)
