@@ -15,10 +15,13 @@ Next week we plan to work on our Page Tabs implementation again, as it is import
 # Evan
 
 ### PROGRESS
+This week I sat down with Steven and Josh to hammer out exact dates we want specific functionality finished. This will give me deadlines to aim for over the next month. For this first week of the term, my goal was to go from a tiny Node script that could respond "hello world" to a multi-file, properly set up Node application that wraps the already-written library I worked on over winter term. It's currently possible to do things like create a book, edit a book [metadata or adding chapters by id], get the book's history, and generate a PDF of the book.
 
 ### PROBLEMS
+Josh's laptop got stolen! Obviously having one member of our team out of commission during April is not ideal. He's working on getting that resolved, though, and I'm confident the frontend team will be able to get back on track. I've offered to help anywhere needed. Personally, this past week has actually been one of the smoothest sailing I've had in a while for this project.
 
 ### PLAN
+Next up is the things required for the next due date of the frontend: by April 10, I plan to support the creation/update/history/PDF generation of scrap objects. I'll also need to get the ability to list a user's books.
 
 # Josh
 
