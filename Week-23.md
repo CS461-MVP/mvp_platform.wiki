@@ -2,6 +2,12 @@
 
 # Steven
 
+## Progress
+
+## Problems
+
+## Plans
+
 # Evan
 
 ## Progress
@@ -11,3 +17,10 @@
 ## Plans
 
 # Josh
+
+
+## Progress
+
+## Problems
+
+## Plans
