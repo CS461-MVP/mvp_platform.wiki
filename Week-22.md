@@ -26,8 +26,10 @@ Next up is the things required for the next due date of the frontend: by April 1
 # Josh
 
 ### PROGRESS
+Not a considerable amount of work was able to be done on my part this week, and unfortunately it didn't go to well in the client meeting. The rest of my group was able get some good work done on the backend and front end. 
 
 ### PROBLEMS
+My laptop got stolen over spring break, and that drastically set me back. I've been working to get it back and up and running again. I will have a lot to catch up on when I finally get it working again, as my laptop had the correct working environment.
 
 ### PLAN
-
+The plan for the rest of this week is to get everything working and discuss with my team what we can be planning and getting ready for when I can use my laptop again. I think everything should go a little more smooth from then on. Our plan is to write out every task from now until it's completely finished.
