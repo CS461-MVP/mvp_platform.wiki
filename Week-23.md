@@ -17,10 +17,19 @@ Josh and I plan to get together this weekend and continue to cross off different
 # Evan
 
 ## Progress
+This week we made a lot of progress on the backend and frontend! I've written up entire spec documents for detailing POST and GET endpoint routes, return values, POST bodies, etc. I've made it possible to do anything that is on the frontend trello before their due date. 
 
 ## Problems
+I have yet to get authentication working. It's on my to-do list at top priority, but it involves setting up a MongoDB instance to manage the conversion between Google oAuth tokens and our own login tokens. I'm not worried about it, though, and I'm sure I'll be able to get that done soon.
 
 ## Plans
+Currently, my TODO has two main parts:
+
+1) version pinning
+
+2) things requiring a MongoDB instance. That's things like favorites, login, unassociated items, etc.
+
+Those are on the plate for next week. In the week after that, my plan is to do search.
 
 # Josh
 
