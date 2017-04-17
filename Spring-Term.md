@@ -1,6 +1,6 @@
 [Terms](https://github.com/CS461-MVP/mvp_platform/wiki/)
 
-* [Week 22](https://github.com/CS461-MVP/mvp_platform/wiki/Week-22 (Week 1))
+* [Week 22](https://github.com/CS461-MVP/mvp_platform/wiki/Week-22 {Week 1})
 * [Week 23](https://github.com/CS461-MVP/mvp_platform/wiki/Week-23)
 * [Week 24](https://github.com/CS461-MVP/mvp_platform/wiki/Week-24)
 * [Week 25](https://github.com/CS461-MVP/mvp_platform/wiki/Week-25)
