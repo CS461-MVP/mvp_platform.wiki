@@ -35,7 +35,12 @@ Those are on the plate for next week. In the week after that, my plan is to do s
 
 
 ## Progress
+Thankfully, this week was much more productive that previous weeks. I had my laptop and Steven and I were able to make make progress on our goals and user stories. These include some of the different collection pages. Right now we're working on finishing the skeleton for the pages.
+
 
 ## Problems
+We don't have a real data base that we're working with as of yet, because we're still experimenting with backend calls. We don't have any real talk from the frontend to the backend. 
 
 ## Plans
+This weekend, Steven and I will be working through more of our frontend stuff. It's looking like Friday's will be major work days for the three of us. This is much needed as we have a lot do to in the next couple of days.
+
