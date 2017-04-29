@@ -2,6 +2,15 @@
 
 # Steven
 
+### PROBLEMS
+This week we have been having problems with simply having enough time to get everything done. Having spent so much time on capstone these past few weeks, while making good progress towards our goals, has put other classes on the back-burner.
+
+### PROGRESS
+Last week and especially this week, we have made a ton of progress now that our blockers have been dealt with. Having learned how Aurelia handles routes and child routes differently has unlocked our ability to develop the more extreme features of our application. We are in the final stretches for being feature complete, and once that is finished, we plan to focus on bug fixes and testing of our application from top to bottom. 
+
+### PLAN
+If we have additional time after these two tasks, we plan to add more functionality in terms of stretch goals and anything else we can think of before the code freeze. After the code freeze we plan on continuing to work on the application for our client.
+
 # Evan
 
 ### PROGRESS
