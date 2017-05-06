@@ -1,6 +1,15 @@
 [Spring Term](https://github.com/CS461-MVP/mvp_platform/wiki/Spring-Term)
 
 # Steven
+## Progress
+We have made it through most of development and are feature complete. We plan to continue making tweaks and improvements where we can going forward however. Evan and I were able to get the remaining issues completed while Josh had to deal with other classes / events.
+
+## Problems
+We have again lost our scheduled meeting time through no fault of our own. So instead of meeting Mondays at 1:00PM, which worked for everyone on the team, we now have to find ANOTHER new time that works for all of us, as well as Carlos... In terms of the project, we had some problems mainly with finding the time to work on the project.
+
+## Plan
+I plan to continue working on the Wired reviews for Friday. I interviewed Courtney Bonn of the Calvary Corvallis iOS and Android applications about her project. After that I plan to work on our Midterm progress report and video. 
+
 
 # Evan
 
