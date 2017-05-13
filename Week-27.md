@@ -2,19 +2,16 @@ __[Spring Term](https://github.com/CS461-MVP/mvp_platform/wiki/Spring-Term)
 
 # Steven
 
-# Evan
-
 ## Progress
-
-This week has been a bit of a recovery week still. The midterm progress report is due on Monday, which means that we're working towards getting that completed, but that's a minor thing. Josh is taking the lead on the progress report for a bit.
+This week we did not focus on the application and instead we have been focusing on our report and presentation. Expo is coming up and we have been preparing for this and plans for next week. Our client has found a time that works for him that allows us to make up the meeting after it was cancelled. 
 
 ## Problems
-
-We were to meet with Carlos last week but it got... "forcibly rescheduled". We were unable to get a new meeting time set up until today, Friday, and so we'll be meeting with him on Monday with any luck. 
+We were unable to meet with Carlos last week, and this week due to our meeting time being given away. We are working on scheduling another meeting and getting our progress report and presentation completed.
 
 ## Plan
+This weekend and Monday we plan to continue working on our progress report and presentation so it is ready for Monday night.
 
-I'll be working on what I need to get done for the progress report. This weekend has a few things in store for me, so I'm planning on letting Josh take the lead on this assignment.
+# Evan
 
 # Josh
 
