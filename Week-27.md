@@ -4,6 +4,18 @@ __[Spring Term](https://github.com/CS461-MVP/mvp_platform/wiki/Spring-Term)
 
 # Evan
 
+## Progress
+
+This week has been a bit of a recovery week still. The midterm progress report is due on Monday, which means that we're working towards getting that completed, but that's a minor thing. Josh is taking the lead on the progress report for a bit.
+
+## Problems
+
+We were to meet with Carlos last week but it got... "forcibly rescheduled". We were unable to get a new meeting time set up until today, Friday, and so we'll be meeting with him on Monday with any luck. 
+
+## Plan
+
+I'll be working on what I need to get done for the progress report. This weekend has a few things in store for me, so I'm planning on letting Josh take the lead on this assignment.
+
 # Josh
 
 ## Progress
