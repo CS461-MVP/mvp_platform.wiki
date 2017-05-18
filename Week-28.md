@@ -5,3 +5,12 @@
 # Evan
 
 # Josh
+
+## Progress
+This week, we were finally able to get a meeting with Carlos, we included us showing him all our progress and him having suggestions on what we should implement in order to get ready for expo. The rest of this week has been dedicated to figuring out travisCI for our continuous integration, and preparing for expo. We are finally ready and will hopefully have our application working at 100% for the demo. 
+
+## Problems
+We are having trouble with TravisCI, as it only seems to be working on my computer and not everyone else's. So I'll be working on that and hopefully getting it working soon. I guess a problem everyone is having is knowing what the situation with the poster is. 
+
+## Plan
+After expo, we just need to continue working on what we have left. This week is crazy with every other class having due dates, so hopefully we'll all be able to balance our homework and what we have left for this class. 
