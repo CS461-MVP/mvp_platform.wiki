@@ -2,6 +2,18 @@
 
 # Steven
 
+## Progress
+We met with Carlos this week and were able to show all of the progress that we have made over the time between our last meeting. Carlos was very pleased with our progress and only had a few changes to suggest before demonstrating our application at expo.
+
+## Problems
+We have a few changes to make to the application, as well as the implementation of Travis CI (Continuous Integration). The logout button has been causing some issues as well, as we are having trouble activating the logout with the API. Currently we clear the cookies and reload the page.
+
+## Plan
+We will continue working on all changes that we have planned and continue to add additional features where we can.
+
+Josh and Evan plan to take a look at the logout button, so it may be working before expo!
+
+
 # Evan
 
 # Josh
