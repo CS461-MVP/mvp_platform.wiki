@@ -16,6 +16,18 @@ Josh and Evan plan to take a look at the logout button, so it may be working bef
 
 # Evan
 
+## Progress
+
+We finally were able to meet with our capstone sponsor, Dr Carlos Jensen, one last time before Expo. We showed him all of the progress we had made in the significant time since our previous meeting. He was very happy with what he saw, though he did have a few pain points that he brought up.
+
+## Problems
+
+There were a few issues that Carlos pointed out that we had to spend some time fixing. In addition, we made a final push to get things like TravisCI, a continuous integration platform, up and running. This allows us to automatically have our tests run every time we push, which allows us to catch issues faster.
+
+## Plan
+
+Expo on the 19th! And then we're finishing up mostly the required capstone documents. There's a decent chance we'll be finishing some polish for Carlos, too, just for good measure, but nothing too groundbreaking.
+
 # Josh
 
 ## Progress
