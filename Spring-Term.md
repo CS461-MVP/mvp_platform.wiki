@@ -7,4 +7,4 @@
 * [Week 26 - Week 5](https://github.com/CS461-MVP/mvp_platform/wiki/Week-26)
 * [Week 27 - Week 6](https://github.com/CS461-MVP/mvp_platform/wiki/Week-27)
 * [Week 28 - Week 7](https://github.com/CS461-MVP/mvp_platform/wiki/Week-28)
-* [Week 29 - Week 8](https://github.com/CS461-MVP/mvp_platform/wiki/Week-29)
+* [Week 29 - Week 8 **(final blogpost)**](https://github.com/CS461-MVP/mvp_platform/wiki/Week-29)
