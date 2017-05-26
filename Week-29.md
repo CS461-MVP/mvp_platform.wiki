@@ -15,6 +15,24 @@ If your project were to be continued next year, what do you think needs to be wo
 
 # Steven
 
+## Progress
+
+## Problems
+
+## Plan
+
 # Evan
 
+## Progress
+
+## Problems
+
+## Plan
+
 # Josh
+
+## Progress
+
+## Problems
+
+## Plan
