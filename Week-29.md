@@ -41,6 +41,20 @@ In the future, I see myself using the web skills for any of my one-off personal 
 
 ## Progress
 
+Overall, I really enjoyed certain aspects of working on this project. My group mates were helpful and informative in areas where I wasn't, and we all balanced each other out pretty well. I think if I had to redo this project from fall term, I would start much much earlier on the heavy portions. I feel like I do this with a lot of my projects, but this one specifically could have been done with a lot less stress involved had we gotten a better head start. I think it's something that would have helped out the rest of my classes as well.
+
+By far the biggest skill I've learned over this period of time is my web development skill. I already had a good understanding of how everything worked from a basic point of view, but this project has definitely increased and pushed my knowledge. I think I can look at web applications and understand them from a more advanced level now.
+
+One of the skills I see myself using in the future is handling group assignments and how to delegate work among everybody. Fall term was a big learning process for everyone, and we didn't mean nearly as much as we should have. Thankfully by Spring term we were able to work more progressively.
+
+What I really enjoyed about the project was knowing exactly what we had to do and then just carrying out the plan. It's always frustrating when you're scrambling for something productive to do and not being able to have everything set up ahead of time. What I wasn't a huge fan of about senior capstone is that the hardest part of it happens in the best time of the year. This also could have probably been prevented had I prepared a little better.
+
+I learned that my teammates have a lot of valuable knowledge in different areas than me, and this ended up being crucial to the success of our application. I learned that my teammates are pretty reliable as well.
+
 ## Problems
 
+I think that if I was my client, I'd be a little shocked at the progress that our team made in a short amount of time at the end. One of the biggest problems we ran into was poor communication between our client and us, and this lead to very little knowledge of how far a long we were with the project. I'm sure that he was frustrated with us at points, but if I were my client, I would be very thrilled with how it turned out. 
+
 ## Plan
+
+If I were to continue working on the project through the following year, I would start by doing way way more testing. Our application didn't have nearly as much testing done to it than was necessary. I think this was pretty troublesome when we started finishing the application. After thorough testing, I think I would start focusing on user feedback and implementing that better.
