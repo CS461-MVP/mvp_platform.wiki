@@ -16,10 +16,21 @@ If your project were to be continued next year, what do you think needs to be wo
 # Steven
 
 ## Progress
+I enjoyed working on this project, when we weren't stressed about deadlines and documentation. I feel that our project has turned out quite well, especially for the problems we had at the beginning of the year. I feel our application is unique and works well. I walked around Expo and realized that many teams did not complete their projects unfortunately. This made me feel better about my position however. I didn't like going in blind to some of the technologies of our application. This did however help with connecting with my teammates. 
+
+I learned a lot of backend technologies while working with Evan, as well as I learned a lot about different JavaScript frameworks like Aurelia while working with both Josh and Evan. Even though they had not worked with this specific framework, they have had experience with other frameworks that work in similar ways. I would say that this is the biggest technical skill I am taking away from this project. I also gained a lot of experience with performing managerial duties and making sure the project was advancing to meet certain deadlines.
+
+I feel that I will me using my skills as a manager, JavaScript framework skills, and web development skills as a whole in the future.
+
 
 ## Problems
+If I was the client for this project I would be satisfied with the work completed, but I wouldn't be satisfied with the communication that took place. I am not satisfied as a student and developer of this project. Communication played a big part of this project and without having an ample supply of it, we were often left wondering how to proceed and discouraged the team from jumping in with both feet. 
 
 ## Plan
+
+In the future, if I were to continue working on this project I would feel that a more organized backend that supports scalability at an increased rate would be beneficial. I also feel that if we had more time we would get to performing long term user studies and make modifications to he user interface to make it more intuitive. We throw a lot of options at the user without introducing them slowly. Another good future implementation would be creating a tutorial system that walks the user through the creation of a scrap, chapter, and book, as well as the other features of the application.
+
+If I were to redo this project again, I would tell myself to start working on the larger portions of the application sooner. Having to figure out the big pieces before we could advance to the next tasks resulted in not much getting done at the beginning of development. Once these big pieces were completed, at least enough to continue with development everything else fell into place. 
 
 # Evan
 
